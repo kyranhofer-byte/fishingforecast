@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>St. Clements Fishing Forecast</title>
+    <link>https://kyran.github.io/fishingforecast/rss.xml</link>
+    <description>Daily fishing conditions for St. Clements, Manitoba.</description>
+    <language>en-us</language>
+
+    <item>
+      <title>Fishing Forecast</title>
+      <link>https://kyran.github.io/fishingforecast/</link>
+      <description><![CDATA[
+        This feed will show your fishing forecast for St. Clements.
+        You can update it anytime by editing rss.xml on GitHub.
+      ]]></description>
+      <guid>forecast-1</guid>
+      <pubDate>Thu, 07 May 2026 23:22:00 CDT</pubDate>
+    </item>
+
+  </channel>
+</rss>
